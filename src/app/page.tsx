@@ -93,7 +93,7 @@ const Resume = () => {
                 </p>
               </section>
 
-              {/* Work Experience Section */}
+              {/* Work Experience Section  */}
               <section className="resume-section">
                 <div className="section-title">
                   <FaBriefcase className="title-icon" />
